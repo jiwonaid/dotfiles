@@ -1,0 +1,24 @@
+{
+    "diffEditor.hideUnchangedRegions.enabled": true,
+    "editor.fontSize": 16,
+    "editor.wordWrap": "on",
+    "files.autoSave": "afterDelay",
+    "files.insertFinalNewline": true,
+    "files.trimTrailingWhitespace": true,
+    "remote.SSH.localServerDownload": "always",
+    "remote.SSH.lockfilesInTmp": true,
+    "telemetry.telemetryLevel": "off",
+    "terminal.integrated.fontSize": 16,
+    "workbench.colorTheme": "Solarized Dark",
+    "claudeCode.preferredLocation": "panel",
+    "chat.agent.sandbox.enabled": "on",
+    "chat.checkpoints.showFileChanges": true,
+    "chat.defaultConfiguration": {
+        "approvals": "assisted"
+    },
+    "github.copilot.enable": {
+        "*": false,
+        "markdown": false,
+        "plaintext": false
+    },
+}
