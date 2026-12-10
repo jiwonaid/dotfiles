@@ -8,6 +8,8 @@ zsh-completions
 
 fzf
 
+gh
+
 git
 
 git-lfs
