@@ -34,6 +34,10 @@ kube-ps1
 
 kubemgr
 
+## Pi
+
+Ponytail
+
 ## From macOS to Windows(PowerToys)
 
 ### Keyboard Manager
